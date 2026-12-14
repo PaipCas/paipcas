@@ -47,8 +47,6 @@ Actualmente estoy fortaleciendo mis habilidades en el **ecosistema JavaScript mo
 1. ⬆️ Pushed undefined commit(s) to [PaipCas/retos-biz-backend](https://github.com/PaipCas/retos-biz-backend)<br>
 2. ⬆️ Pushed undefined commit(s) to [PaipCas/retos-biz-backend](https://github.com/PaipCas/retos-biz-backend)<br>
 3. ⬆️ Pushed undefined commit(s) to [PaipCas/retos-biz](https://github.com/PaipCas/retos-biz)<br>
-4. ⬆️ Pushed undefined commit(s) to [PaipCas/retos-biz-backend](https://github.com/PaipCas/retos-biz-backend)<br>
-5. ⬆️ Pushed undefined commit(s) to [PaipCas/retos-biz](https://github.com/PaipCas/retos-biz)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ---
